@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raising Together Foundation</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <img src="R.jpg" alt="Organisation Logo" class="logo">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav-inner">
+    <a class="brand" href="index.html"><span class="badge">Raising Together Foundation</span></a>
+    <nav class="menu" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="enquiry.html">Enquiry</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container section">
+  <h1>Enquiry Form</h1>
+  <p class="lead">Use this form for product/service enquiries. If the organisation is an NPO, customise for volunteering or donations.</p>
+
+  <form class="form needs-validate" action="#" method="post">
+    <div class="row">
+      <div>
+        <label for="fname">First Name *</label>
+        <input id="fname" name="fname" required placeholder="Simon">
+      </div>
+      <div>
+        <label for="lname">Last Name *</label>
+        <input id="lname" name="lname" required placeholder="Gibbs">
+      </div>
+    </div>
+    <div class="row">
+      <div>
+        <label for="email">Email *</label>
+        <input id="email" name="email" type="email" required placeholder="you@example.com">
+      </div>
+      <div>
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" placeholder="+27 ...">
+      </div>
+    </div>
+    <div>
+      <label for="topic">Topic *</label>
+      <select id="topic" name="topic" required>
+        <option value="">Select one</option>
+        <option>General Enquiry</option>
+        <option>Service / Product Quote</option>
+        <option>Volunteer</option>
+        <option>Donation</option>
+      </select>
+    </div>
+    <div>
+      <label for="message">Message *</label>
+      <textarea id="message" name="message" required placeholder="Tell us what you need..."></textarea>
+    </div>
+    <div class="help">This form is client-side only for the assignment. To make it functional, connect it to a server or form service.</div>
+    <button class="btn primary" type="submit">Submit Enquiry</button>
+  </form>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© <span id="year"></span> Raising Together Foundation. Creating Change, One Life at a Time.</p>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>
